@@ -1,0 +1,31 @@
+// Admin-spezifische Stile (Editor an das Theme anpassen)
+.editor {
+    min-height: 12rem;
+    background: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
+
+.ql-toolbar.ql-snow,
+.ql-container.ql-snow {
+    border-color: var(--bs-border-color);
+}
+
+.ql-toolbar.ql-snow {
+    border-radius: var(--bs-border-radius) var(--bs-border-radius) 0 0;
+    background: var(--bs-tertiary-bg);
+}
+
+.ql-container.ql-snow {
+    border-radius: 0 0 var(--bs-border-radius) var(--bs-border-radius);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+[data-bs-theme="dark"] .ql-snow .ql-stroke { stroke: var(--bs-body-color); }
+[data-bs-theme="dark"] .ql-snow .ql-fill { fill: var(--bs-body-color); }
+[data-bs-theme="dark"] .ql-snow .ql-picker { color: var(--bs-body-color); }
+
+.editor.is-invalid + .ql-container,
+.ql-container:has(.is-invalid) {
+    border-color: var(--bs-danger);
+}

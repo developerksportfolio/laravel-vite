@@ -1,0 +1,50 @@
+<?php
+
+return [
+    'attributes' => [
+        'note' => 'note',
+        'participant_ids' => 'participants',
+        'phone' => 'phone',
+        'terms' => 'terms and conditions',
+    ],
+    'create' => [
+        'add_participant' => '+ Add participant',
+        'age' => ':age y.',
+        'already_booked' => 'already booked',
+        'contact' => 'Feel free to contact :email.',
+        'heading' => 'Book a date',
+        'not_online' => 'Unfortunately this date cannot be booked online.',
+        'note' => 'Note (optional)',
+        'on_waitlist' => 'on waiting list (position :position)',
+        'phone' => 'Phone for questions',
+        'submit' => 'Confirm booking',
+        'terms' => 'I accept the :link.',
+        'terms_link' => 'terms and conditions',
+        'title' => 'Book: :title',
+        'voucher' => 'Voucher code (optional)',
+        'voucher_hint' => 'Applied to confirmed spots.',
+        'waitlist_info' => 'This date is fully booked – you will be put on the waiting list and move up automatically as soon as a spot becomes free.',
+        'who' => 'Who is taking part?',
+    ],
+    'errors' => [
+        'invalid_participants' => 'Invalid choice of participants.',
+        'no_participant' => 'Please choose at least one participant.',
+        'not_online' => 'This date cannot be booked online.',
+        'terms' => 'Please accept the terms and conditions.',
+    ],
+    'summary' => [
+        'already_booked' => ':names already booked',
+        'confirmed' => '{1} 1 spot booked|[0,*] :count spots booked',
+        'nothing' => 'Nothing booked',
+        'rejected' => ':names: unfortunately fully booked',
+        'waitlisted' => '{1} 1 participant on the waiting list|[0,*] :count participants on the waiting list',
+    ],
+    'voucher' => [
+        'applied' => 'Voucher: :amount applied.',
+        'failed' => 'The voucher could not be applied.',
+        'invalid' => 'This voucher code is invalid or can no longer be redeemed.',
+        'not_applied' => 'The voucher was not applied because no spot was confirmed.',
+        'nothing_open' => 'Nothing is left to pay for this booking.',
+        'only_confirmed' => 'Vouchers can only be redeemed on confirmed bookings.',
+    ],
+];

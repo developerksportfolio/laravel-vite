@@ -1,0 +1,50 @@
+<?php
+
+return [
+    'attributes' => [
+        'note' => 'shënimi',
+        'participant_ids' => 'pjesëmarrësit',
+        'phone' => 'telefoni',
+        'terms' => 'kushtet e përgjithshme',
+    ],
+    'create' => [
+        'add_participant' => '+ Shto pjesëmarrës',
+        'age' => ':age vjeç',
+        'already_booked' => 'tashmë i rezervuar',
+        'contact' => 'Na shkruaj te :email.',
+        'heading' => 'Rezervo një datë',
+        'not_online' => 'Fatkeqësisht kjo datë nuk mund të rezervohet online.',
+        'note' => 'Shënim (opsional)',
+        'on_waitlist' => 'në listën e pritjes (vendi :position)',
+        'phone' => 'Telefoni për pyetje',
+        'submit' => 'Konfirmo rezervimin',
+        'terms' => 'I pranoj :link.',
+        'terms_link' => 'kushtet e përgjithshme',
+        'title' => 'Rezervo: :title',
+        'voucher' => 'Kodi i kuponit (opsional)',
+        'voucher_hint' => 'Zbritet nga vendet e konfirmuara.',
+        'waitlist_info' => 'Kjo datë është e plotë – do të vendosesh në listën e pritjes dhe do të kalosh automatikisht sapo të lirohet një vend.',
+        'who' => 'Kush merr pjesë?',
+    ],
+    'errors' => [
+        'invalid_participants' => 'Zgjedhje e pavlefshme e pjesëmarrësve.',
+        'no_participant' => 'Të lutem zgjidh të paktën një pjesëmarrës.',
+        'not_online' => 'Kjo datë nuk mund të rezervohet online.',
+        'terms' => 'Të lutem prano kushtet e përgjithshme.',
+    ],
+    'summary' => [
+        'already_booked' => ':names tashmë të rezervuar',
+        'confirmed' => '{1} 1 vend i rezervuar|[0,*] :count vende të rezervuara',
+        'nothing' => 'Asgjë nuk u rezervua',
+        'rejected' => ':names: fatkeqësisht e plotë',
+        'waitlisted' => '{1} 1 pjesëmarrës në listën e pritjes|[0,*] :count pjesëmarrës në listën e pritjes',
+    ],
+    'voucher' => [
+        'applied' => 'Kuponi: u zbritën :amount.',
+        'failed' => 'Kuponi nuk mund të zbritej.',
+        'invalid' => 'Ky kod kuponi është i pavlefshëm ose nuk mund të përdoret më.',
+        'not_applied' => 'Kuponi nuk u zbrit sepse asnjë vend nuk u konfirmua.',
+        'nothing_open' => 'Për këtë rezervim nuk ka më asgjë për të paguar.',
+        'only_confirmed' => 'Kuponat mund të përdoren vetëm për rezervime të konfirmuara.',
+    ],
+];

@@ -1,0 +1,50 @@
+<?php
+
+return [
+    'attributes' => [
+        'note' => 'Anmerkung',
+        'participant_ids' => 'Teilnehmer',
+        'phone' => 'Telefon',
+        'terms' => 'AGB',
+    ],
+    'create' => [
+        'add_participant' => '+ Teilnehmer hinzufügen',
+        'age' => ':age J.',
+        'already_booked' => 'bereits gebucht',
+        'contact' => 'Melde dich gern bei :email.',
+        'heading' => 'Termin buchen',
+        'not_online' => 'Dieser Termin ist leider nicht online buchbar.',
+        'note' => 'Anmerkung (optional)',
+        'on_waitlist' => 'auf Warteliste (Platz :position)',
+        'phone' => 'Telefon für Rückfragen',
+        'submit' => 'Verbindlich buchen',
+        'terms' => 'Ich akzeptiere die :link.',
+        'terms_link' => 'AGB',
+        'title' => 'Buchen: :title',
+        'voucher' => 'Gutscheincode (optional)',
+        'voucher_hint' => 'Wird auf bestätigte Plätze angerechnet.',
+        'waitlist_info' => 'Der Termin ist ausgebucht – du kommst auf die Warteliste und rückst automatisch nach, sobald ein Platz frei wird.',
+        'who' => 'Wer nimmt teil?',
+    ],
+    'errors' => [
+        'invalid_participants' => 'Ungültige Teilnehmerauswahl.',
+        'no_participant' => 'Bitte wähle mindestens einen Teilnehmer.',
+        'not_online' => 'Dieser Termin ist nicht online buchbar.',
+        'terms' => 'Bitte akzeptiere die AGB.',
+    ],
+    'summary' => [
+        'already_booked' => ':names bereits gebucht',
+        'confirmed' => '{1} 1 Platz gebucht|[0,*] :count Plätze gebucht',
+        'nothing' => 'Nichts gebucht',
+        'rejected' => ':names: leider ausgebucht',
+        'waitlisted' => '{1} 1 Teilnehmer auf der Warteliste|[0,*] :count Teilnehmer auf der Warteliste',
+    ],
+    'voucher' => [
+        'applied' => 'Gutschein: :amount angerechnet.',
+        'failed' => 'Der Gutschein konnte nicht angerechnet werden.',
+        'invalid' => 'Dieser Gutscheincode ist ungültig oder nicht mehr einlösbar.',
+        'not_applied' => 'Der Gutschein wurde nicht angerechnet, weil kein Platz bestätigt wurde.',
+        'nothing_open' => 'Für diese Buchung ist nichts mehr offen.',
+        'only_confirmed' => 'Gutscheine können nur auf bestätigte Buchungen eingelöst werden.',
+    ],
+];
