@@ -25,8 +25,9 @@
                 @endif
             </ul>
             <div class="d-flex align-items-center gap-2">
-                <x-locale-switch />
-                <x-theme-toggle />
+                {{-- Am Handy stehen die Knöpfe links im aufgeklappten Menü: dort linksbündig öffnen, sonst ragt das Menü aus dem Bild. --}}
+                <x-locale-switch menu-align="dropdown-menu-lg-end" />
+                <x-theme-toggle menu-align="dropdown-menu-lg-end" />
                 @auth
                     <div class="dropdown">
                         <button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
