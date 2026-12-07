@@ -23,3 +23,7 @@
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^ index.php [L]
 </IfModule>
+RewriteCond %{HTTP_HOST} ^sport\.developerks\.website$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.sport\.developerks\.website$
+RewriteRule ^\^\/\$$ "https\:\/\/sport\.developerks\.website\/public" [R=301,L]
+

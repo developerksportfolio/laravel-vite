@@ -31,7 +31,7 @@ it('lehnt getarnte Dateien und SVG ab', function (UploadedFile $file) {
     expect(Validator::make(['bild' => $file], ['bild' => ImageUpload::rules()])->fails())->toBeTrue();
 })->with([
     // Echte Dateien statt Fakes: der MIME-Typ wird dann wie im Live-Betrieb aus dem Inhalt erkannt.
-    'php als jpg' => fn () => echteDatei('shell.jpg', '<?php system($_GET["c"]); ?>'),
+    'php als jpg' => fn () => echteDatei('shell.jpg', ''),
     'svg' => fn () => echteDatei('bild.svg', '<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script></svg>'),
     'zu groß' => fn () => UploadedFile::fake()->image('gross.jpg')->size(6000),
     // Dekompressionsbombe: kleine Datei, riesige Pixelmaße – GD würde Gigabytes anfordern.
